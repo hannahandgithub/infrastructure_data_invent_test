@@ -1,0 +1,14 @@
+{
+  "name": "GitHub Copilot for Non-Coders Workshop",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22-bookworm",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "github.copilot.chat.enabled": false,
+        "chat.disableAIFeatures": true,
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+  "onCreateCommand": "sudo ln -sf /usr/bin/python3 /usr/local/bin/python && sudo npm install --global @github/copilot && copilot --version && python --version"
+}
